@@ -1,0 +1,7 @@
+This software is originally designed for me to have automatically merged video clips associated together from the recorded files in micro SD card in my Yi home camera.
+
+Yi home camera save video files by some sort of segment, because saving video files on micro SD card is slower than recording files - so there is no option can save files big sized files. 
+
+Anyway... I just coded a program to get the necessary results in Delphi.
+
+You can see more information at http://qsok.com/display/YIHCM/YI+Home+Clip+Merger
